@@ -85,7 +85,15 @@ section{padding:120px 0}
 .card figcaption{padding:12px 14px;font-size:13px;color:var(--light-muted)}
 .card figcaption b{color:var(--light-ink);display:block;font-size:14px}
 @keyframes reel{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* arrows at each end: nudge the reel by hand (the loop pauses while you do), and the only way to move it when the
+   visitor's computer asks for reduced motion (then the reel scrolls by hand instead of drifting on its own) */
+.reelwrap{position:relative}
+.rarrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:46px;height:46px;border-radius:50%;border:1px solid var(--light-line);background:#fff;color:var(--light-ink);font-size:30px;line-height:1;cursor:pointer;box-shadow:0 10px 30px rgba(18,38,63,.18);display:grid;place-items:center;padding:0 0 4px;opacity:.9}
+.rarrow:hover{opacity:1;transform:translateY(-50%) scale(1.06)}.rarrow.prev{left:18px}.rarrow.next{right:18px}
+.track.manual{animation:none;width:auto;overflow-x:auto;scroll-snap-type:x proximity;padding:20px 40px;scrollbar-width:none;cursor:grab}.track.manual::-webkit-scrollbar{display:none}
+.track.manual .card{scroll-snap-align:center}.track.manual.dragging{cursor:grabbing;scroll-snap-type:none}
 @media(prefers-reduced-motion:reduce){.track{animation:none}}
+@media(max-width:700px){.rarrow{width:38px;height:38px;font-size:24px}.rarrow.prev{left:8px}.rarrow.next{right:8px}}
 
 /* sticky feature story */
 .story{padding:60px 0 0}
