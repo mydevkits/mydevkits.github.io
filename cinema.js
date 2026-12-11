@@ -104,5 +104,6 @@
   // lead form result
   var q = new URLSearchParams(location.search).get("lead");
   if (q === "ok") { var f = document.getElementById("leadform"); if (f) f.style.display = "none"; var ok = document.getElementById("thanks"); if (ok) { ok.style.display = "block"; ok.scrollIntoView({ block: "center" }); } }
+  if (q === "check") { var cf = document.getElementById("checkfail"); if (cf) { cf.style.display = "block"; cf.scrollIntoView({ block: "center" }); } }
   if (q === "missing") { var m = document.getElementById("missing"); if (m) { m.style.display = "block"; m.scrollIntoView({ block: "center" }); } }
 })();

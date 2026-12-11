@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="cinema.css?v=1">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
 
@@ -68,7 +69,7 @@
  <a class="card" href="https://demos.mydevkits.com/sample-plumbing/?demo=1"><div class="bar"><i></i><i></i><i></i><span>redwaterplumbing.com</span></div><img src="img/shot_plumbing.jpg" alt=""><figcaption><b>Redwater Plumbing</b>Request an estimate right on the first screen</figcaption><span class="open">Open the site &rarr;</span></a>
  <a class="card" href="https://demos.mydevkits.com/sample-boutique/?demo=1"><div class="bar"><i></i><i></i><i></i><span>prairieandpinemercantile.com</span></div><img src="img/shot_boutique.jpg" alt=""><figcaption><b>Prairie &amp; Pine Mercantile</b>Shop online, this week's arrivals, visit the store</figcaption><span class="open">Open the site &rarr;</span></a>
  </div></div>
- <p style="text-align:center;font-size:13.5px;color:var(--light-muted);margin-top:26px">Click any of them and look around. The Salty Johnson is a real client, live today; the rest are complete, working sites for made-up businesses, built with the same tools. Yours gets your name, your photos, your colors.</p>
+ <p style="text-align:center;font-size:13.5px;color:var(--light-muted);margin-top:26px">Click any of them and look around. Every one is a complete, working site built with the same tools. Yours gets your name, your photos, your colors.</p>
 </section>
 
 <!-- ===== sticky phone story ===== -->
@@ -224,10 +225,12 @@
  <label>Your email</label><input name="email" type="email" required placeholder="you@example.com" autocomplete="email">
  <label>How did you hear about us? <span style="color:#aab4c0">(optional)</span></label>
  <select name="source"><option value="">Pick one</option><option>Facebook or Instagram</option><option>Google</option><option>A postcard in the mail</option><option>The newspaper</option><option>Another business owner</option><option>Joey</option><option>Somewhere else</option></select>
+ <div class="cf-turnstile" data-sitekey="0x4AAAAAAGqB7NL9FbLgz5UJ" style="margin:6px 0 12px"></div>
  <button class="btn btn-green" type="submit">Build my preview</button>
  <div class="consent">We'll email the preview link and a few follow-ups about it; every email has a stop link. No spam, no selling your address. <a href="privacy.html">Privacy</a>.</div>
  </form>
  <div class="thanks" id="thanks"><b>Building it now.</b>Check your email in the morning (look in spam if it's not there) for the link. Reply to that email with photos, hours, or anything you'd like changed. Joey</div>
+ <div class="thanks" id="checkfail" style="border-color:#d9a514;background:#fdf3d8"><b>Quick check didn't go through.</b>Please wait for the little security check above the button to finish, then press Build my preview again.</div>
  <div class="thanks" id="missing" style="border-color:#d9a514;background:#fdf3d8"><b>One thing missing.</b>We need the business name and an email address to send the link to.</div>
  </div>
 </section>
@@ -243,7 +246,7 @@
  <p class="fine"><a href="websites.html">Everything included</a> &middot; <a href="pricing.html">Pricing</a> &middot; <a href="builds.html">Custom software</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="refunds.html">Refunds</a> &middot; hello@mydevkits.com</p>
 </footer>
 
-<script src="cinema.js?v=1" defer></script>
+<script src="cinema.js?v=2" defer></script>
 <script src="widget.js?v=6"></script>
 </body>
 </html>
